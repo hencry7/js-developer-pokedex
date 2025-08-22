@@ -1,0 +1,5 @@
+@import '../global/global.css';
+
+@import './partials/header.css';
+@import './partials/pokemons__list.css';
+@import './partials/modal.css';

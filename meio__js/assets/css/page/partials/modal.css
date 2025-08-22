@@ -1,0 +1,148 @@
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal.hidden {
+    display: none;
+}
+
+.modal-content {
+    color: white;
+    width: 100%;
+    height: 100vh;
+    max-width: 600px;
+    text-align: center;
+    display: grid;
+    grid-template-rows: 1fr 2fr;
+}
+
+.modal-secund-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: .2fr .3fr 1fr;
+    grid-template-areas:
+        "volta ."
+        "s s"
+        "img img"
+    ;
+
+
+    padding: 0 30px 0 20px;
+    justify-items: left;
+    margin-top: 30px;
+    width: 100%;
+}
+
+.modal-third-content {
+    display: grid;
+    grid-template-columns: repeat(2, .5fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-areas:
+        "nome id"
+        "tipo id"
+    ;
+    width: 100%;
+    grid-area: s;
+    justify-items: left;
+    justify-content: space-around;
+}
+
+.modal_status {
+    display: grid;
+    grid-template-columns: .4fr 1fr;
+    grid-template-rows: repeat(8, 1fr);
+    background-color: rgb(224, 230, 235);
+    border-radius: 70px 70px 0 0;
+    width: 100%;
+    color: black;
+    padding-top: 60px;
+    padding-left: 40px;
+    font-size: 1.4rem;
+    justify-items: left;
+}
+
+.status-2 {
+    justify-self: left;
+    margin-left: 20px;
+    font-weight: 400;
+    font-size: 1.2rem;
+}
+
+
+.modal_tipo {
+    grid-area: tipo;
+    margin-top: 10px;
+}
+
+.type-badge {
+    font-size: 1rem;
+    margin-right: 10px;
+    padding: 4px 10px;
+    border-radius: 1rem;
+    filter: brightness(1.2);
+}
+
+.modal_nome {
+    grid-area: nome;
+    align-self: center;
+    font-size: 2.5rem;
+    margin-top: 15px;
+}
+
+.modal_numero {
+    grid-area: id;
+    color: rgba(255, 255, 255, 0.784);
+    font-size: 1.1rem;
+    justify-self: right;
+    align-self: center;
+}
+
+
+
+.modal_photo {
+    grid-area: img;
+    margin: 0 auto;
+    margin-bottom: -60px;
+    z-index: 1;
+    align-self: flex-end;
+    max-width: 230px;
+    max-height: 230px;
+    min-height: 279px;
+    width: 100%;
+}
+
+
+
+.close {
+    background-color: white;
+    cursor: pointer;
+    grid-area: volta;
+    font-size: 20px;
+    border: none;
+    border-radius: 10rem;
+    padding: .4rem;
+    width: 40px;
+    align-self: self-start;
+
+}
+
+.close:hover {
+    background-color: #a9a7a7;
+    color: white;
+}
+
+
+@media screen and (min-width: 600px) {
+    .modal-content {
+        border-radius: 1.5rem;
+        min-height: 400px;
+    }
+}

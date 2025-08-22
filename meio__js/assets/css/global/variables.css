@@ -1,0 +1,230 @@
+:root {
+    --color-white: #fff;
+    --color-black: #000;
+
+    --color-prima: #eceef3;
+
+    --color-fire: #ee7f30;
+    --color-grass: #77c850;
+}
+
+.modal.normal .modal-content {
+    background-color: #a6a877;
+}
+
+.modal.grass .modal-content {
+    background-color: #66af45;
+}
+
+.modal.fire .modal-content {
+    background-color: #ef7d2b;
+}
+
+.modal.water .modal-content {
+    background-color: #678fee;
+}
+
+.modal.electric .modal-content {
+    background-color: #f7cf2e;
+}
+
+.modal.ice .modal-content {
+    background-color: #98d5d7;
+}
+
+.modal.ground .modal-content {
+    background-color: #dfbf69;
+}
+
+.modal.flying .modal-content {
+    background-color: #a98ff0;
+}
+
+.modal.poison .modal-content {
+    background-color: #a040a0;
+}
+
+.modal.fighting .modal-content {
+    background-color: #bf3029;
+}
+
+.modal.psychic .modal-content {
+    background-color: #f65687;
+}
+
+.modal.dark .modal-content {
+    background-color: #725847;
+}
+
+.modal.rock .modal-content {
+    background-color: #b8a137;
+}
+
+.modal.bug .modal-content {
+    background-color: #a8b720;
+}
+
+.modal.ghost .modal-content {
+    background-color: #6e5896;
+}
+
+.modal.steel .modal-content {
+    background-color: #b9b7cf;
+}
+
+.modal.dragon .modal-content {
+    background-color: #6f38f6;
+}
+
+.modal.fairy .modal-content {
+    background-color: #f9aec7;
+}
+
+.normal {
+    background-color: #a6a877;
+}
+
+.grass {
+    background-color: #66af45;
+}
+
+.fire {
+    background-color: #ef7d2b;
+}
+
+.water {
+    background-color: #678fee;
+}
+
+.electric {
+    background-color: #f7cf2e;
+}
+
+.ice {
+    background-color: #98d5d7;
+}
+
+.ground {
+    background-color: #dfbf69;
+}
+
+.flying {
+    background-color: #a98ff0;
+}
+
+.poison {
+    background-color: #a040a0;
+}
+
+.fighting {
+    background-color: #bf3029;
+}
+
+.psychic {
+    background-color: #f65687;
+}
+
+.dark {
+    background-color: #725847;
+}
+
+.rock {
+    background-color: #b8a137;
+}
+
+.bug {
+    background-color: #a8b720;
+}
+
+.ghost {
+    background-color: #6e5896;
+}
+
+.steel {
+    background-color: #b9b7cf;
+}
+
+.dragon {
+    background-color: #6f38f6;
+}
+
+.fairy {
+    background-color: #f9aec7;
+}
+
+.type-badge.normal {
+    background-color: #a6a877;
+}
+
+.type-badge.grass {
+    background-color: #66af45;
+}
+
+.type-badge.fire {
+    background-color: #ef7d2b;
+}
+
+.type-badge.water {
+    background-color: #678fee;
+}
+
+.type-badge.electric {
+    background-color: #f7cf2e;
+    color: #000;
+}
+
+.type-badge.ice {
+    background-color: #98d5d7;
+    color: #000;
+}
+
+.type-badge.ground {
+    background-color: #dfbf69;
+    color: #000;
+}
+
+.type-badge.flying {
+    background-color: #a98ff0;
+}
+
+.type-badge.poison {
+    background-color: #a040a0;
+}
+
+.type-badge.fighting {
+    background-color: #bf3029;
+}
+
+.type-badge.psychic {
+    background-color: #f65687;
+}
+
+.type-badge.dark {
+    background-color: #725847;
+}
+
+.type-badge.rock {
+    background-color: #b8a137;
+}
+
+.type-badge.bug {
+    background-color: #a8b720;
+}
+
+.type-badge.ghost {
+    background-color: #6e5896;
+}
+
+.type-badge.steel {
+    background-color: #b9b7cf;
+    color: #000;
+}
+
+.type-badge.dragon {
+    background-color: #6f38f6;
+}
+
+.type-badge.fairy {
+    background-color: #f9aec7;
+    color: #000;
+}
